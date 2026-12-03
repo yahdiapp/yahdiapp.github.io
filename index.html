@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>يَهْدِي</title>
-<meta name="theme-color" content="#0f4a36">
+<meta name="theme-color" content="#0a3a2d">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -14,7 +14,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&family=Noto+Kufi+Arabic:wght@600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Noto+Kufi+Arabic:wght@600;800&family=Reem+Kufi:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
 /* VOICE: formal, calm and hospitable — fit for a government presentation
    IDEA: a dedicated handheld companion device the pilgrim carries
@@ -260,6 +260,73 @@ body.appv .tabbar{padding-bottom:max(10px,env(safe-area-inset-bottom))}
 body.appv .ahead{padding-top:max(10px,env(safe-area-inset-top))}
 .shell{border-radius:36px;padding:7px}.screen{border-radius:30px;height:clamp(560px,82vh,720px)}.grill{display:none}.sbar{padding:8px 16px}.brand small{display:none}.tabs a{padding:6px 10px;font-size:.85rem}
 table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start;white-space:normal}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--mut)}.stack td:empty{display:none}}
+/* ===== v2: Haram marble + Kiswa emerald, Reem Kufi display, arch motif ===== */
+:root{--em:light-dark(#0e4d3c,#3fa57c);--em2:light-dark(#0a3a2d,#0b2a20);--gold2:light-dark(#b8913a,#d8b25e);
+--bg:light-dark(#eef2ef,#0b1a14);--card:light-dark(#ffffff,#12251d);--scr:light-dark(#f6f7f4,#0d1d17);--line:light-dark(#e1e7e2,#1f3a2e);
+--ink:light-dark(#17211c,#eaf1ec);--mut:light-dark(#5e6b64,#a3b5aa);--gs:light-dark(#e6f0ea,#173327);--g:var(--em);
+--sh:0 1px 2px rgba(14,77,60,.06),0 8px 24px -12px rgba(14,77,60,.18)}
+h1,h2,h3,.ahead b,.idc b,.where b,.sosbig{font-family:"Reem Kufi","Noto Kufi Arabic","IBM Plex Sans Arabic",sans-serif}
+.top,.ahead{background:var(--em2) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Cg fill='none' stroke='%23d8b25e' stroke-opacity='.22' stroke-width='1'%3E%3Cpath d='M28 6l6 16 16 6-16 6-6 16-6-16-16-6 16-6z'/%3E%3Cpath d='M12 12h32v32H12z' transform='rotate(45 28 28)'/%3E%3C/g%3E%3C/svg%3E");background-size:56px}
+.ahead{padding:12px 16px;gap:12px;border-bottom:1px solid rgba(216,178,94,.35)}
+.ahead b{font-size:1.25rem;font-weight:700;letter-spacing:0}
+.ahead button{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:14px}
+.ahead .lg{box-shadow:0 0 0 2px var(--gold2)}
+.scr{padding:16px 16px 22px;gap:14px;background:var(--scr)}
+/* hero: the arch window */
+.hero{border:0;border-radius:0;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpath d='M0 100V34C0 16 30 7 50 0c20 7 50 16 50 34v66z'/%3E%3C/svg%3E") center/100% 100% no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpath d='M0 100V34C0 16 30 7 50 0c20 7 50 16 50 34v66z'/%3E%3C/svg%3E") center/100% 100% no-repeat;filter:drop-shadow(0 10px 20px rgba(14,77,60,.2))}
+.hello{justify-content:center;text-align:center;margin-top:-4px}
+.hello h2{font-size:1.45rem;color:var(--em);font-weight:700}
+.hello p{font-size:.95rem;color:var(--mut)}
+.hello::after{content:"";display:block}
+/* facts */
+.facts{gap:10px}
+.facts div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:10px 14px;box-shadow:var(--sh)}
+.facts span{font-size:.78rem}.facts b{font-size:1rem;color:var(--ink)}
+/* main buttons */
+.big5{gap:12px}
+.bb,.bb.alt{background:var(--card);color:var(--ink);border:1px solid var(--line);box-shadow:var(--sh);border-radius:24px;min-height:118px;font-size:1.02rem;font-weight:600;gap:10px;padding:14px 10px}
+.bb .ic,.bb.alt .ic{width:3rem;height:3rem;padding:.7rem;border-radius:50%;background:var(--gs);color:var(--em);stroke-width:2}
+.big5 .bb[data-act=gohome]{background:linear-gradient(160deg,var(--em),var(--em2));color:#fff;border-color:transparent}
+.big5 .bb[data-act=gohome] .ic{background:rgba(255,255,255,.14);color:#f3dc9a}
+.bb.sos{background:linear-gradient(135deg,#c62f22,#8f1a12);color:#fff;border:0;border-radius:999px;min-height:72px;font-size:1.12rem;box-shadow:0 12px 24px -12px rgba(143,26,18,.6)}
+.bb.sos .ic{background:rgba(255,255,255,.16);color:#fff;width:2.6rem;height:2.6rem;padding:.55rem}
+.bb:active{transform:scale(.98)}
+body.simple .bb{min-height:136px;font-size:1.25rem}
+/* quick links */
+.quick{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.qk{display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:18px;min-height:58px;padding:8px 12px;font-weight:600;font-size:.92rem;color:var(--ink);text-align:start}
+.qk .ic{width:2.2rem;height:2.2rem;padding:.45rem;border-radius:12px;background:var(--gs);color:var(--em);flex:none}
+/* screen headers */
+.top2 h2{font-size:1.4rem;color:var(--ink);font-weight:700}
+.bk{border-radius:50%;background:var(--card);border:1px solid var(--line);box-shadow:var(--sh);color:var(--em)}
+/* surfaces */
+.card,.ph,.svc,.rr,details.rit,.steps li,.kv{border-radius:20px;border-color:var(--line);box-shadow:var(--sh);background:var(--card)}
+.btn{border-radius:18px;min-height:56px;background:var(--em);font-weight:600;box-shadow:0 10px 20px -14px rgba(14,77,60,.7)}
+.btn.ghost{background:var(--card);color:var(--em);border:1.5px solid var(--line);box-shadow:var(--sh)}
+.btn.red{background:linear-gradient(135deg,#c62f22,#8f1a12)}
+.chips button{border-radius:999px;min-height:40px;padding:4px 14px;background:var(--card);border-color:var(--line);font-weight:500}
+.chips button[aria-pressed=true]{background:var(--em);border-color:var(--em);color:#fff}
+.mapbox,.mini{border-radius:24px;border-color:var(--line);box-shadow:var(--sh)}
+.disc{border-radius:16px;background:var(--gs);color:var(--mut)}
+.where{background:linear-gradient(160deg,var(--em),var(--em2));color:#fff;border-radius:28px;padding:26px 16px}
+.where .ic{color:#f3dc9a}.where b{color:#fff;font-size:1.7rem}.where small{color:rgba(255,255,255,.78)}
+.okc{border-radius:22px;background:var(--card);border:1px solid var(--line);border-inline-start:4px solid var(--em);box-shadow:var(--sh)}
+.sosbig{box-shadow:0 0 0 14px rgba(198,47,34,.12),0 0 0 30px rgba(198,47,34,.06),0 20px 30px -12px rgba(143,26,18,.6);font-weight:700}
+.play{background:var(--em)}
+.idc{background:linear-gradient(160deg,var(--em),var(--em2));color:#fff;border-radius:24px}.idc span:not(.av){color:rgba(255,255,255,.8)!important}
+.busi{border-radius:22px;background:linear-gradient(160deg,#0e7490,#0b5468)}
+.board{border-radius:22px}
+/* tab bar */
+.tabbar{background:color-mix(in srgb,var(--card) 92%,transparent);backdrop-filter:blur(10px);border-top:1px solid var(--line);padding:6px 8px 14px}
+.tabbar button{position:relative;font-weight:500;color:var(--mut)}
+.tabbar button[aria-current=page]{color:var(--em)}
+.tabbar button[aria-current=page]::after{content:"";position:absolute;top:-6px;width:28px;height:3px;border-radius:3px;background:var(--gold2)}
+.cap{border-radius:18px;background:var(--em2)}
+.mbox{border-radius:28px}
+.me{border-radius:22px;padding:12px 14px;box-shadow:var(--sh);border-color:var(--line);background:var(--card)}
+.me .av{box-shadow:0 0 0 2px var(--card),0 0 0 4px var(--gold2)}
+.me .badge{background:var(--gs);color:var(--em);font-weight:600}
+.sosbig{margin:34px auto}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -568,9 +635,6 @@ const trackHTML=(steps,k)=>`<ol class="track">${steps.map((s,i)=>`<li class="${i
 
 const V={
 home:()=>{const d=dn(S.dest);return `<img class="hero" src="${LOGO}" alt=""><div class="hello"><div><h2>${t('hello')}</h2><p>${t('tag')}</p></div></div>
-<button class="me" data-go="card"><span class="av">${avatar}</span><span><b>${t('vName')}</b><small>${t('vGroup')} · ${t('campName')}</small></span><span class="badge">${t('cardT')}</span></button>
-${S.simple?'':`<div class="mini" data-go="map">${mapSVG(S.dest,true)}<span class="tag">${t('illus')}</span></div>
-<div class="facts"><div><span>${t('res')}</span><b>${t('campName')}</b></div><div><span>${t('distTo')(d.s)}</span><b>${d.dist} <small>${t('sim')}</small></b></div></div>`}
 <div class="big5">
 <button class="bb" data-act="gohome">${ic('home')}${t('b1')}</button>
 <button class="bb" data-go="where">${ic('pin')}${t('b2')}</button>
@@ -578,8 +642,10 @@ ${S.simple?'':`<div class="mini" data-go="map">${mapSVG(S.dest,true)}<span class
 <button class="bb alt" data-go="health">${ic('health')}${t('b4')}</button>
 <button class="bb sos" data-go="sos">${ic('sos')}${t('b5')}</button>
 </div>
-${S.simple?'':`<div class="row2"><button class="btn ghost" data-act="toharam">${ic('nav')}${t('toHaram')}</button><button class="btn ghost" data-go="bus">${ic('bus')}${t('busBtn')}</button></div><div class="row2"><button class="btn ghost" data-go="miqat">${ic('pin')}${t('miqBtn')}</button><button class="btn ghost" data-go="ziy">${ic('book')}${t('ziyBtn')}</button></div>`}`},
-
+${S.simple?'':`<div class="quick"><button class="qk" data-act="toharam">${ic('nav')}<span>${t('toHaram')}</span></button><button class="qk" data-go="bus">${ic('bus')}<span>${t('busBtn')}</span></button><button class="qk" data-go="miqat">${ic('pin')}<span>${t('miqBtn')}</span></button><button class="qk" data-go="ziy">${ic('book')}<span>${t('ziyBtn')}</span></button></div>
+<button class="me" data-go="card"><span class="av">${avatar}</span><span><b>${t('vName')}</b><small>${t('vGroup')} · ${t('campName')}</small></span><span class="badge">${t('cardT')}</span></button>
+<div class="mini" data-go="map">${mapSVG(S.dest,true)}<span class="tag">${t('illus')}</span></div>
+<div class="facts"><div><span>${t('res')}</span><b>${t('campName')}</b></div><div><span>${t('distTo')(d.s)}</span><b>${d.dist} <small>${t('sim')}</small></b></div></div>`}`},
 map:()=>{const d=dn(S.dest);return `${hdr(t('mapTitle'))}
 <div class="chips">${DESTS.map(k=>`<button data-dest="${k}" aria-pressed="${S.dest===k}">${dn(k).n}</button>`).join('')}</div>
 <div class="mapbox"><div class="mv">${mapSVG(S.dest,false,S.view)}</div><div class="mctl"><button data-act="zin" aria-label="+">+</button><button data-act="zout" aria-label="−">−</button></div><div class="mpre"><button data-act="zpre" data-z="haram">${t('zHaram')}</button><button data-act="zpre" data-z="mash">${t('zMash')}</button><button data-act="zpre" data-z="all">${t('zAll')}</button></div><div class="north">${t('north')}<br>↑</div><div class="scl"></div></div>
