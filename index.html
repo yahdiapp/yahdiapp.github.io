@@ -367,17 +367,17 @@ body.simple .bb{min-height:136px;font-size:1.25rem}
 .sosbig{margin:34px auto}
 /* splash */
 .screen{position:relative}
-#splash{position:absolute;inset:0;z-index:40;display:flex;flex-direction:column;align-items:center;justify-content:center;background:radial-gradient(120% 70% at 50% 42%,#ffffff 0,#f3f6f3 60%,#e8efea 100%);cursor:pointer;transition:opacity .5s ease,transform .5s ease}
-@media (prefers-color-scheme:dark){#splash{background:radial-gradient(120% 70% at 50% 42%,#12352a 0,#0b1f18 70%)}#splash .spw{color:#eaf1ec!important}#splash .spl{color:#d8b25e!important}}
-:root[data-theme=dark] #splash{background:radial-gradient(120% 70% at 50% 42%,#12352a 0,#0b1f18 70%)}
+#splash{position:absolute;inset:0;z-index:40;display:flex;flex-direction:column;align-items:center;justify-content:center;background:linear-gradient(180deg,#cfe5d9 0%,#e3efe7 38%,#f6f4ea 72%,#fffdf8 100%);cursor:pointer;transition:opacity .5s ease,transform .5s ease}
+
+
 #splash.out{opacity:0;transform:scale(1.03);pointer-events:none}
 #splash[hidden]{display:none}
 .spc{display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 24px}
-.spm{width:136px;height:159px;filter:drop-shadow(0 18px 24px rgba(10,58,45,.28));overflow:visible}
-.spw{font:700 3rem/1.1 "IBM Plex Sans Arabic",sans-serif;color:#0e4d3c;margin-top:22px}
-.spl{font:600 1.05rem/1 "IBM Plex Sans Arabic",sans-serif;color:#a8832f;letter-spacing:.32em;margin-top:18px;direction:ltr}
-.spt{font-size:1rem;color:#5e6b64;margin-top:26px;max-width:34ch;line-height:1.6}
-.spb{position:absolute;bottom:max(34px,env(safe-area-inset-bottom));display:flex;align-items:center;gap:12px;font-weight:600;font-size:.95rem;color:#0e4d3c}
+.sprow{display:flex;align-items:center;gap:18px;direction:rtl}.spm{width:92px;height:107px;filter:drop-shadow(0 10px 16px rgba(10,58,45,.22));overflow:visible;flex:none}.spn{display:flex;flex-direction:column;align-items:flex-start}
+.spw{font:700 3.1rem/1 "IBM Plex Sans Arabic",sans-serif;color:#0a3a2d}
+.spl{font:600 2.2rem/1 "IBM Plex Sans Arabic",sans-serif;color:#0a3a2d;margin-top:10px;direction:ltr;letter-spacing:.01em}
+.spt{margin-top:46px;display:flex;flex-direction:column;align-items:center;gap:6px;color:#0a3a2d}.spt b{font-size:1.55rem;font-weight:700}.spt span{font-size:1.55rem;font-weight:600;direction:ltr}
+.spb{position:absolute;bottom:max(34px,env(safe-area-inset-bottom));font-size:.9rem;color:#8a9a92;direction:rtl}
 .spb span{width:28px;height:1.5px;background:#c9a24a}
 .sp-arch{transform-origin:60px 136px;animation:spA .7s cubic-bezier(.2,.8,.2,1) both}
 .sp-line{stroke-dasharray:340;stroke-dashoffset:340;animation:spL 1s .35s ease-out forwards}
@@ -448,7 +448,7 @@ body.simple .bb{min-height:136px;font-size:1.25rem}
         <div class="grill"></div>
         <div class="screen">
           <div class="sbar"><span id="clock">--:--</span><span><span class="sim" id="net">5G</span> · 82%</span></div>
-          <div id="splash" role="img" aria-label="يَهْدِي — رفيقك في الحج"><div class="spc"><svg class="spm" viewBox="0 0 120 140" aria-hidden="true"><defs><linearGradient id="spE" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d7a5c"/><stop offset="1" stop-color="#0a3a2d"/></linearGradient><linearGradient id="spG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3dc9a"/><stop offset=".55" stop-color="#c9a24a"/><stop offset="1" stop-color="#9c7526"/></linearGradient></defs><path class="sp-arch" d="M8 136V64C8 36 38 19 60 4c22 15 52 32 52 60v72z" fill="url(#spE)"/><path class="sp-line" d="M8 136V64C8 36 38 19 60 4c22 15 52 32 52 60v72" fill="none" stroke="url(#spG)" stroke-width="3" stroke-linecap="round"/><g class="sp-star" transform="translate(60 84)"><rect x="-24" y="-24" width="48" height="48" rx="3" fill="url(#spG)"/><rect x="-24" y="-24" width="48" height="48" rx="3" fill="url(#spG)" transform="rotate(45)"/><circle r="15" fill="#0e4d3c"/><path class="sp-pin" d="M0 9c-5-6-8-9-8-13a8 8 0 0116 0c0 4-3 7-8 13z" fill="#fbf6e9"/><circle cy="-4" r="3" fill="#0e4d3c"/></g></svg><div class="spw">يَهْدِي</div><div class="spl">Yahdi</div><div class="spt">رفيقك في الحج… إرشاد وطمأنينة في كل خطوة</div></div><div class="spb"><span></span>أمانتنا ضيوف الرحمن<span></span></div></div>
+          <div id="splash" role="img" aria-label="يَهْدِي — رفيقك في الحج"><div class="spc"><div class="sprow"><svg class="spm" viewBox="0 0 120 140" aria-hidden="true"><defs><linearGradient id="spE" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d7a5c"/><stop offset="1" stop-color="#0a3a2d"/></linearGradient><linearGradient id="spG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3dc9a"/><stop offset=".55" stop-color="#c9a24a"/><stop offset="1" stop-color="#9c7526"/></linearGradient></defs><path class="sp-arch" d="M8 136V64C8 36 38 19 60 4c22 15 52 32 52 60v72z" fill="url(#spE)"/><path class="sp-line" d="M8 136V64C8 36 38 19 60 4c22 15 52 32 52 60v72" fill="none" stroke="url(#spG)" stroke-width="3" stroke-linecap="round"/><g class="sp-star" transform="translate(60 84)"><rect x="-24" y="-24" width="48" height="48" rx="3" fill="url(#spG)"/><rect x="-24" y="-24" width="48" height="48" rx="3" fill="url(#spG)" transform="rotate(45)"/><circle r="15" fill="#0e4d3c"/><path class="sp-pin" d="M0 9c-5-6-8-9-8-13a8 8 0 0116 0c0 4-3 7-8 13z" fill="#fbf6e9"/><circle cy="-4" r="3" fill="#0e4d3c"/></g></svg><div class="spn"><div class="spw">يَهْدِي</div><div class="spl">Yahdi</div></div></div><div class="spt"><b>إرشادٌ في كل خطوة</b><span>Guiding every step</span></div></div><div class="spb">إصدار 1.0.0 (20261204)</div></div>
           <div id="roles" hidden><div class="rlh"><img class="rll" alt="" src=""><h2>مرحبًا بك في يَهْدِي</h2><p>اختر طريقة الدخول</p></div>
 <div class="rlg">
 <button class="rl" data-role="pilgrim"><span class="rli" style="--c:#0e4d3c"><svg class="ic" viewBox="0 0 24 24"><path d="M12 12a4 4 0 100-8 4 4 0 000 8zM4 21c0-4 4-6 8-6s8 2 8 6"/></svg></span><b>الحاج</b><small>الإرشاد والخدمات وطلب المساعدة</small></button>
